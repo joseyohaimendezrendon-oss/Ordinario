@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Templo del Manga - Coleccionismo Serio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>El Templo del Manga ⛩️</h1>
+        
+        <a href="carrito.html" class="carrito-icono">
+            <i class="fas fa-shopping-cart"></i> Carrito
+        </a>
+
+        <div class="nav">
+            <a href="#inicio">Home</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#novedades">Novedades</a>
+            <a href="#registro">Cuenta</a>
+            <a href="#contacto">Contacto</a>
+            <a href="devoluciones.html">Devoluciones</a> <a href="terminos.html">Términos</a> 
+            <a href="autor.html">Autor</a> 
+        </div>
+    </div>
+
+    <div class="main">
+        
+        <section id="inicio" class="seccion">
+            <h2>🔥 TÍTULOS IMPRESCINDIBLES 🔥</h2>
+            <div class="carrusel-contenedor">
+                <div class="carrusel-pista">
+                    <img src="img/manga1.webp" alt="Manga Destacado A">
+                    <img src="img/manga2.webp" alt="Manga Destacado B">
+                    <img src="img/manga3.webp" alt="Manga Destacado C">
+                    <img src="img/manga4.webp" alt="Manga Destacado D">
+                    <img src="img/manga5.webp" alt="Manga A Copia"> 
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="seccion">
+            <h2>📚 CATÁLOGO DE COLECCIÓN 📚</h2>
+            
+            <div class="catalogo-grid">
+
+
+                <div class="tarjeta-manga">
+                    <img src="img/vaga.webp" alt="Vagabond Vol. 1">
+                    <h3>Vagabond Vol. 1</h3>
+                    <p>Autor: Takehiko Inoue</p>
+                    <p>Precio: $19.99 USD</p>
+                    <button class="btn-comprar" onclick="comprar('Vagabond Vol. 1')">
+                        Comprar
+                    </button> 
+                </div>
+
+                <div class="tarjeta-manga">
+                    <img src="img/seinen.webp" alt="Berserk Deluxe Vol. 1">
+                    <h3>Berserk Deluxe Vol. 1</h3>
+                    <p>Autor: Kentaro Miura</p>
+                    <p>Precio: $49.99 USD</p>
+                    <button class="btn-comprar" onclick="comprar('Berserk Deluxe Vol. 1')">
+                        Comprar
+                    </button>
+                </div>
+
+                <div class="tarjeta-manga">
+                    <img src="img/monster.webp" alt="Monster Edición Perfecta Vol. 1">
+                    <h3>Monster Perfect Vol. 1</h3>
+                    <p>Autor: Naoki Urasawa</p>
+                    <p>Precio: $24.50 USD</p>
+                    <button class="btn-comprar" onclick="comprar('Monster Perfect Vol. 1')">
+                        Comprar
+                    </button>
+                </div>
+                
+                <div class="tarjeta-manga">
+                    <img src="img/deaht note.webp" alt="Death Note Black Edition Vol. 1">
+                    <h3>Death Note Black Vol. 1</h3>
+                    <p>Autor: Tsugumi Ohba</p>
+                    <p>Precio: $16.00 USD</p>
+                    <button class="btn-comprar" onclick="comprar('Death Note Black Vol. 1')">
+                        Comprar
+                    </button>
+                </div>
+
+                <div class="tarjeta-manga">
+                    <img src="img/spy1.webp" alt="Spy x Family Vol. 1">
+                    <h3>Spy x Family Vol. 1</h3>
+                    <p>Autor: Tatsuya Endo</p>
+                    <p>Precio: $12.00 USD</p>
+                    <button class="btn-comprar" onclick="comprar('Spy x Family Vol. 1')">
+                        Comprar
+                    </button>
+                </div>
+
+                <div class="tarjeta-manga">
+                    <img src="img/chainwa.webp" alt="Chainsaw Man Vol. 1">
+                    <h3>Chainsaw Man Vol. 1</h3>
+                    <p>Autor: Tatsuki Fujimoto</p>
+                    <p>Precio: $11.50 USD</p>
+                    <button class="btn-comprar" onclick="comprar('Chainsaw Man Vol. 1')">
+                        Comprar
+                    </button>
+                </div>
+
+            </div>
+        </section>
+        
+        <section id="novedades" class="seccion">
+            <h2>✨ PRÓXIMOS LANZAMIENTOS ✨</h2>
+            <p>Descubre los mangas que llegan este mes y resérvalos antes que nadie.</p>
+            <a href="lanzamientos.html" class="enlace-externo">Ver Calendario Completo</a> 
+        </section>
+
+        <section id="registro" class="seccion">
+            <h2>🔑 CREAR CUENTA DE COLECCIONISTA 🔑</h2>
+            <form>
+                Nombre: <input type="text" name="nombre"><br><br>
+                Email: <input type="email" name="email"><br><br>
+                <input type="submit" value="Registrarse" class="btn-comprar">
+            </form>
+        </section>
+
+        <section id="criticas" class="seccion">
+            <h2>🗣️ CRÍTICAS Y RESEÑAS 🗣️</h2>
+            <p>Lee lo que dicen los coleccionistas de nuestros productos más vendidos.</p>
+            
+            <a href="criticas.html" class="btn-comprar" 
+                style="background-color: var(--color-accent); color: var(--color-dark-blue); padding: 10px 20px; text-decoration: none;">
+                Ver Todas las Reseñas
+            </a>
+            
+            <blockquote style="color: var(--color-accent); margin-top: 20px;">
+                "La calidad de los tomos es excelente y el envío es seguro." - Cliente Premium.
+            </blockquote>
+        </section>
+        
+        <section id="contacto" class="seccion">
+            <h2>📞 SOPORTE AL COLECCIONISTA 📞</h2>
+            <p>Email: <a href="mailto:soporte@eltemplodelmanga.com">soporte@eltemplodelmanga.com</a></p>
+            <p>Teléfono: 555-MANGA</p>
+        </section>
+
+        <section id="info-legal" class="seccion">
+            <h2>📦 INFORMACIÓN DE ENVÍOS Y DEVOLUCIONES 📦</h2>
+            <p><a href="devoluciones.html">Política de Devoluciones</a> | <a href="terminos.html">Aviso Legal</a></p> 
+        </section>
+        
+    </div>
+
+    <div class="footer">
+        © 2025 El Templo del Manga | Colecciones que valen la pena.
+    </div>
+
+    <script src="cart.js"></script>
+
+</body>
+</html>

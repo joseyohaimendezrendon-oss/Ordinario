@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario de Lanzamientos</title>
+    <link rel="stylesheet" href="styles.css"> 
+    
+    <style>
+        .lista-lanzamientos {
+            list-style: none; /* Quitamos los puntos de la lista */
+            padding: 0;
+            text-align: left;
+        }
+        .item-manga {
+            display: flex; /* Para poner la imagen y el texto en línea */
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #ccc;
+        }
+        .item-manga:last-child {
+            border-bottom: none;
+        }
+        .item-manga img {
+            width: 100px; /* Tamaño de la miniatura */
+            height: 150px;
+            object-fit: cover;
+            margin-right: 20px;
+            border: 3px solid var(--color-accent); /* Borde dorado */
+            border-radius: 4px;
+        }
+        .item-manga .info {
+            color: var(--color-medium-gray);
+        }
+        .item-manga h3 {
+            color: var(--color-dark-blue);
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body style="background-color: #0F1C3F;">
+    <div class="header">
+        <h1>📅 Próximos Lanzamientos</h1>
+    </div>
+    <div class="main">
+        <section class="seccion">
+            <h2>Mangas que Llegan este Mes</h2>
+            
+            <ul class="lista-lanzamientos">
+                
+                <li class="item-manga">
+                    <img src="img/zzz.webp"Portada de One Piece Vol. 104">
+                    <div class="info">
+                        <h3>One Piece Vol. 104</h3>
+                        <p>Fecha de lanzamiento: 10 de Diciembre</p>
+                        <p>Género: Shonen, Aventura</p>
+                    </div>
+                </li>
+                
+                <li class="item-manga">
+                    <img src="img/jjk.webp" alt="Portada de Jujutsu Kaisen Vol. 22">
+                    <div class="info">
+                        <h3>Jujutsu Kaisen Vol. 22</h3>
+                        <p>Fecha de lanzamiento: 15 de Diciembre</p>
+                        <p>Género: Shonen, Fantasía Oscura</p>
+                    </div>
+                </li>
+
+                <li class="item-manga">
+                    <img src="img/spy.webp" alt="Portada de Spy x Family Vol. 12">
+                    <div class="info">
+                        <h3>Spy X Family Vol. 12</h3>
+                        <p>Fecha de lanzamiento: 20 de Diciembre</p>
+                        <p>Género: Comedia, Acción</p>
+                    </div>
+                </li>
+
+            </ul>
+
+            <p style="margin-top: 20px;"><a href="index.html">Volver al Inicio</a></p>
+        </section>
+    </div>
+    <div class="footer">© 2025 El Templo del Manga</div>
+</body>
+</html>s

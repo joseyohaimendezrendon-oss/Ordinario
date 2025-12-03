@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra | El Templo del Manga</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="cart.js" defer></script>
+</head>
+<body>
+
+    <div class="header">
+        <h1>El Templo del Manga ⛩️</h1>
+        
+        <a href="carrito.html" class="carrito-icono">
+            <i class="fas fa-shopping-cart"></i> Carrito
+        </a>
+
+        <div class="nav">
+            <a href="index.html#inicio">Home</a>
+            <a href="index.html#catalogo">Catálogo</a>
+            <a href="index.html#novedades">Novedades</a>
+            <a href="index.html#registro">Cuenta</a>
+            <a href="index.html#contacto">Contacto</a>
+            <a href="devoluciones.html">Devoluciones</a> <a href="terminos.html">Términos</a> 
+            <a href="autor.html">Autor</a> 
+        </div>
+    </div>
+
+    <div class="main">
+        
+        <section id="checkout-section" class="seccion">
+            <h2>🔒 Finalizar Compra Segura 🔒</h2>
+            
+            <div id="payment-summary">
+                </div>
+            
+            <form id="payment-form">
+                
+                <h3>Datos de la Tarjeta</h3>
+
+                <div class="form-group">
+                    <label for="card-number"><i class="fas fa-credit-card"></i> Número de Tarjeta:</label>
+                    <input type="text" id="card-number" required pattern="\d{16}" placeholder="16 dígitos" maxlength="16">
+                </div>
+
+                <div class="form-group">
+                    <label for="card-name"><i class="fas fa-user"></i> Nombre en la Tarjeta:</label>
+                    <input type="text" id="card-name" required placeholder="Nombre Completo">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group expiry-group">
+                        <label for="expiry-date"><i class="fas fa-calendar-alt"></i> Fecha de Vencimiento:</label>
+                        <input type="text" id="expiry-date" required pattern="\d{2}/\d{2}" placeholder="MM/AA" maxlength="5">
+                    </div>
+                    <div class="form-group cvv-group">
+                        <label for="cvv"><i class="fas fa-lock"></i> CVV:</label>
+                        <input type="text" id="cvv" required pattern="\d{3,4}" placeholder="3 o 4 dígitos" maxlength="4">
+                    </div>
+                </div>
+                
+                <button type="submit" id="pay-button" class="btn-comprar btn-checkout-final">
+                    Pagar $XX.XX USD
+                </button>
+            </form>
+            
+            <p class="security-message"><i class="fas fa-shield-alt"></i> Tu conexión es segura (SSL).</p>
+        </section>
+
+    </div>
+
+    <div class="footer">
+        © 2025 El Templo del Manga | Colecciones que valen la pena.
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const total = urlParams.get('total') || '0.00';
+            const totalDisplay = document.getElementById('payment-summary');
+            const payButton = document.getElementById('pay-button');
+            const paymentForm = document.getElementById('payment-form');
+
+            // Mostrar el total
+            totalDisplay.innerHTML = `<p class="total-pago-final">Total a Pagar: <span>$${total} USD</span></p>`;
+            payButton.textContent = `Pagar $${total} USD`;
+
+            // Lógica de simulación de pago
+            paymentForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // 1. Vaciar el carrito
+                saveCart([]); // La función saveCart está en cart.js
+
+                // 2. Mostrar mensaje de éxito
+                showCustomMessage(
+                    `¡Pago de $${total} USD realizado con éxito! Tu pedido será procesado. ¡Gracias!`,
+                    'alert',
+                    // Callback para redirigir después de aceptar el mensaje
+                    () => {
+                        window.location.href = 'index.html';
+                    }
+                );
+            });
+        });
+    </script>
+</body>
+</html>
